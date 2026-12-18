@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seobykn.vercel.app/sitemap.xml
